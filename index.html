@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>JC Bazar | Beauty and Skincare Store</title>
+<meta name="claude:search" content="Demo online beauty and skincare store called JC Bazar. Browse makeup, Korean beauty, skincare and hair oil products by category, open a product page, add items to a cart and place an order. Also has About, Services, Client Feedback and Contact Us pages. Plum and rose design.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#fbf6f8;--sf:#fff;--ink:#2a1626;--mut:#6f5a69;--plum:#5a1e4a;--rose:#c93a73;--line:#eadbe3;--on:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#190e17;--sf:#25172a;--ink:#f6e9f1;--mut:#b9a3b2;--plum:#d9a0c8;--rose:#ee6a9b;--line:#412c43;--on:#190e17}}
+:root[data-theme="dark"]{--bg:#190e17;--sf:#25172a;--ink:#f6e9f1;--mut:#b9a3b2;--plum:#d9a0c8;--rose:#ee6a9b;--line:#412c43;--on:#190e17}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;margin:0;line-height:1.2}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav{max-width:1100px;margin:auto;display:flex;align-items:center;gap:2px;padding:10px 16px;overflow-x:auto}
+.logo{font:700 24px Georgia,serif;color:var(--plum);margin-right:auto;white-space:nowrap}
+nav a{color:var(--mut);text-decoration:none;padding:6px 11px;border-radius:6px;white-space:nowrap}
+nav a.on{color:var(--rose);font-weight:700}
+.cartb{background:var(--plum);color:var(--on)!important;border-radius:20px!important;margin-left:8px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--rose);outline-offset:2px}
+main{max-width:1100px;margin:auto;padding:24px 16px 56px}
+h1{font-size:clamp(32px,7vw,54px);color:var(--plum)}h2{font-size:30px;color:var(--plum);margin-bottom:14px}
+.sub{color:var(--mut);max-width:56ch}
+.btn{display:inline-block;background:var(--rose);color:#fff;padding:11px 22px;border-radius:24px;border:0;font:inherit;font-weight:700;text-decoration:none;cursor:pointer}
+.btn.alt{background:none;border:1.5px solid var(--plum);color:var(--plum)}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;align-items:center;padding:20px 0 30px}
+.hero p{margin:14px 0 20px}.hero svg{width:100%;max-height:300px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px;margin-bottom:34px}
+.card{background:var(--sf);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.card>a{display:block;text-decoration:none;color:inherit;padding:14px 14px 0}.card svg{display:block;width:100%;height:130px;background:var(--bg);border-radius:8px}
+.card h3{font-size:17px;margin:10px 0 2px}.card small{color:var(--mut)}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 14px 14px}.row b{color:var(--rose)}
+.row .btn{padding:7px 14px;font-size:14px}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-bottom:34px}
+.cat{background:var(--plum);color:var(--on);border:0;border-radius:10px;padding:26px 18px;font:700 20px Georgia,serif;text-align:left;cursor:pointer}
+.cat small{display:block;font:14px system-ui;opacity:.85;margin-top:4px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 20px}
+.tabs button{font:inherit;padding:7px 16px;border:1.5px solid var(--plum);background:none;color:var(--plum);border-radius:20px;cursor:pointer}
+.tabs button.on{background:var(--plum);color:var(--on)}
+.perks{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-bottom:34px}
+.box{background:var(--sf);border:1px solid var(--line);border-radius:10px;padding:16px 18px}.box h3{font-size:18px;margin-bottom:4px;color:var(--plum)}.box p{margin:0;color:var(--mut);font-size:15px}
+.pd{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px;margin:12px 0 30px}
+.pd svg{width:100%;background:var(--sf);border:1px solid var(--line);border-radius:10px;height:320px}
+.tag{background:var(--rose);color:#fff;font-size:13px;padding:2px 10px;border-radius:12px}
+.price{font:700 28px Georgia,serif;color:var(--rose);margin:8px 0}
+.back{color:var(--plum);text-decoration:none;font-weight:600}
+table{width:100%;border-collapse:collapse;margin-bottom:16px}td{padding:10px 6px;border-bottom:1px solid var(--line);vertical-align:middle}
+.q button{width:28px;height:28px;border-radius:50%;border:1px solid var(--plum);background:none;color:var(--plum);cursor:pointer;font:inherit}.q span{display:inline-block;min-width:26px;text-align:center}
+.rm{background:none;border:0;color:var(--mut);cursor:pointer;text-decoration:underline;font:inherit}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;align-items:start}
+form{display:grid;gap:12px}label{display:grid;gap:4px;font-weight:600;font-size:15px}
+input,select,textarea{font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--sf);color:var(--ink)}
+.err{color:var(--rose);margin:0;min-height:1.2em}.stars{color:#e0a23b;letter-spacing:2px}
+#toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--plum);color:var(--on);padding:10px 20px;border-radius:24px;opacity:0;pointer-events:none;transition:opacity .2s}#toast.on{opacity:1}
+footer{text-align:center;color:var(--mut);font-size:14px;padding:20px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<header><nav id="nav">
+<span class="logo">JC Bazar</span>
+<a data-v="home" href="#home">Home</a><a data-v="shop" href="#shop">Shop</a><a data-v="about" href="#about">About</a><a data-v="services" href="#services">Services</a><a data-v="feedback" href="#feedback">Client Feedback</a><a data-v="contact" href="#contact">Contact Us</a><a class="cartb" data-v="cart" href="#cart" id="cb">Cart (0)</a>
+</nav></header>
+<main id="app"></main>
+<div id="toast" role="status"></div>
+<footer>JC Bazar · Beauty and Skincare · 0300-1234567 · info@jcbazar.com · Demo store</footer>
+<script>
+var CATS=["Makeup","Korean Beauty","Skincare","Hair Oils"],COL={"Makeup":"#c93a73","Korean Beauty":"#4f9d83","Skincare":"#d99a2b","Hair Oils":"#6b4aa3"};
+var P=[
+{id:"foundation",n:"Matte Liquid Foundation",c:"Makeup",p:1850,d:"Lightweight liquid foundation with a smooth matte finish and medium to full coverage that lasts through the day.",u:"Apply a small amount to the face and blend with a sponge or brush."},
+{id:"eyeshadow",n:"12 Shade Eyeshadow Palette",c:"Makeup",p:2200,d:"Twelve blendable matte and shimmer shades, from soft neutrals to bold evening colours.",u:"Apply with a brush on a primed lid and blend the edges."},
+{id:"lipstick",n:"Velvet Matte Lipstick",c:"Makeup",p:950,d:"Creamy, comfortable matte lipstick with rich colour in one swipe.",u:"Apply from the centre of the lips outwards."},
+{id:"snail",n:"Snail Mucin Essence",c:"Korean Beauty",p:3400,d:"A lightweight Korean essence that leaves skin hydrated, soft and smooth.",u:"After toner, pat 2 to 3 drops into the face and neck, morning and night."},
+{id:"masks",n:"Rice Water Sheet Masks (10 pack)",c:"Korean Beauty",p:1600,d:"Ten soothing sheet masks soaked in rice water essence for a fresh, hydrated look.",u:"Leave on clean skin for 15 to 20 minutes, then pat in the extra essence."},
+{id:"centella",n:"Centella Calming Cream",c:"Korean Beauty",p:2900,d:"A gentle cream with centella extract that comforts and moisturises tired skin.",u:"Apply as the last step of your evening routine."},
+{id:"vitc",n:"Vitamin C Brightening Serum",c:"Skincare",p:2100,d:"A daily serum that helps skin look brighter and more even.",u:"Apply 3 to 4 drops on clean skin in the morning, then moisturiser and sunscreen."},
+{id:"moist",n:"Hydrating Face Moisturizer",c:"Skincare",p:1500,d:"A light daily moisturiser that keeps skin soft and comfortable without feeling greasy.",u:"Apply on clean skin morning and night."},
+{id:"spf",n:"SPF 50 Daily Sunscreen",c:"Skincare",p:1750,d:"Broad spectrum sun protection with a light, non-sticky finish that sits well under makeup.",u:"Apply generously 15 minutes before going out and reapply every 2 to 3 hours."},
+{id:"argan",n:"Argan Hair Oil",c:"Hair Oils",p:1300,d:"A nourishing oil that adds shine and softness and helps tame frizz.",u:"Massage a few drops into the scalp or the lengths of damp or dry hair."},
+{id:"onion",n:"Onion Hair Oil",c:"Hair Oils",p:1100,d:"A traditional-style hair oil blend to care for the scalp and keep hair feeling strong.",u:"Massage into the scalp, leave for 1 hour or overnight, then wash."},
+{id:"castor",n:"Coconut and Castor Hair Oil",c:"Hair Oils",p:900,d:"A rich blend for deep conditioning of dry hair, lashes and brows.",u:"Warm slightly, apply to hair, leave for 30 minutes and wash."}];
+var RV=[["Ayesha K.","The serum and sunscreen are my daily routine now. Delivery took only two days.",5],["Hira S.","Original products and careful packing. The eyeshadow palette is beautiful.",5],["Maria T.","Good prices on Korean skincare. The sheet masks were fresh and well sealed.",4],["Sana R.","The hair oil really made my hair feel softer. I will order again.",5]];
+var C={},cat="All",$=function(i){return document.getElementById(i)};
+try{C=JSON.parse(localStorage.getItem("jc")||"{}")}catch(e){}
+function save(){try{localStorage.setItem("jc",JSON.stringify(C))}catch(e){}}
+function rs(n){return "Rs. "+n.toLocaleString("en-US")}
+function find(i){return P.filter(function(x){return x.id===i})[0]}
+function count(){var n=0;for(var k in C)n+=C[k];return n}
+function sub(){var t=0;for(var k in C){var p=find(k);if(p)t+=p.p*C[k]}return t}
+function img(p){var c=COL[p.c];return '<svg viewBox="0 0 120 140" aria-hidden="true"><rect x="44" y="12" width="32" height="22" rx="4" fill="var(--plum)"/><rect x="30" y="32" width="60" height="96" rx="12" fill="'+c+'"/><rect x="38" y="64" width="44" height="40" rx="4" fill="#fff" opacity=".9"/><rect x="43" y="72" width="34" height="4" fill="'+c+'"/><rect x="43" y="82" width="24" height="3" fill="'+c+'" opacity=".6"/></svg>'}
+function card(p){return '<div class="card"><a href="#'+p.id+'">'+img(p)+'<h3>'+p.n+'</h3><small>'+p.c+'</small></a><div class="row"><b>'+rs(p.p)+'</b><button class="btn" data-add="'+p.id+'">Add to cart</button></div></div>'}
+function box(t,x){return '<div class="box"><h3>'+t+'</h3><p>'+x+'</p></div>'}
+function home(){return '<div class="hero"><div><h1>Glow every day</h1><p class="sub">Makeup, Korean beauty, skincare and hair oils delivered to your door. Original products, simple prices.</p><a class="btn" href="#shop">Shop now</a> <a class="btn alt" href="#services">Our services</a></div><svg viewBox="0 0 300 200" aria-hidden="true"><rect x="30" y="30" width="60" height="150" rx="12" fill="#c93a73"/><rect x="105" y="60" width="70" height="120" rx="12" fill="#4f9d83"/><rect x="190" y="20" width="80" height="160" rx="14" fill="#d99a2b"/><rect x="45" y="10" width="30" height="24" rx="4" fill="var(--plum)"/><rect x="125" y="40" width="30" height="24" rx="4" fill="var(--plum)"/><rect x="215" y="2" width="30" height="22" rx="4" fill="var(--plum)"/></svg></div><h2>Shop by category</h2><div class="cats">'+CATS.map(function(c){return '<button class="cat" data-cat="'+c+'">'+c+'<small>'+P.filter(function(p){return p.c==c}).length+' products</small></button>'}).join("")+'</div><h2>Best sellers</h2><div class="grid">'+[P[3],P[6],P[1],P[9]].map(card).join("")+'</div><div class="perks">'+box("Cash on delivery","Pay when your order arrives.")+box("Free delivery","On orders above Rs. 3,000.")+box("Original products","Sourced from trusted suppliers.")+box("Easy returns","Damaged or wrong item? We will fix it.")+'</div>'}
+function shop(){var L=P.filter(function(p){return cat=="All"||p.c==cat});return '<h1>Shop</h1><div class="tabs">'+["All"].concat(CATS).map(function(c){return '<button data-cat="'+c+'" class="'+(c==cat?"on":"")+'">'+c+'</button>'}).join("")+'</div><div class="grid">'+L.map(card).join("")+'</div>'}
+function detail(p){var rel=P.filter(function(x){return x.c==p.c&&x.id!=p.id});return '<a class="back" href="#shop">‹ Back to Shop</a><div class="pd"><div>'+img(p)+'</div><div><span class="tag">'+p.c+'</span><h1 style="font-size:34px;margin-top:8px">'+p.n+'</h1><div class="price">'+rs(p.p)+'</div><p>'+p.d+'</p><p><b>How to use:</b> '+p.u+'</p><p class="sub">Cash on delivery available. Free delivery above Rs. 3,000.</p><button class="btn" data-add="'+p.id+'">Add to cart</button> <a class="btn alt" href="#cart" data-add="'+p.id+'">Buy now</a></div></div><h2>More in '+p.c+'</h2><div class="grid">'+rel.map(card).join("")+'</div>'}
+function about(){return '<h1>About JC Bazar</h1><p class="sub" style="margin:12px 0">JC Bazar is an online beauty and skincare store. We bring makeup, Korean beauty, skincare and hair oils together in one place, so you can build a full routine without visiting many shops.</p><p class="sub" style="margin-bottom:20px">Every order is checked and packed by hand, and our team is happy to help you choose the right product for your skin.</p><div class="perks">'+box("Our mission","Make good skincare and beauty easy to buy.")+box("Our range","Makeup, Korean beauty, skincare and hair oils.")+box("Our promise","Original products and honest prices.")+'</div>'}
+function services(){return '<h1>Services</h1><div class="perks" style="margin-top:18px">'+box("Home delivery","Delivery across the country in 2 to 4 days.")+box("Cash on delivery","Pay in cash when your parcel arrives.")+box("Skin advice","Message us for help choosing products.")+box("Easy returns","Report a damaged or wrong item within 3 days.")+box("Gift wrapping","Beautiful packing for birthdays and weddings.")+box("Bulk orders","Special prices for salons and shops.")+'</div>'}
+function feedback(){return '<h1>Client feedback</h1><div class="grid" style="margin-top:18px">'+RV.map(function(r){return '<div class="box"><div class="stars">'+"★".repeat(r[2])+"☆".repeat(5-r[2])+'</div><p style="color:var(--ink);margin:8px 0">'+r[1]+'</p><p>'+r[0]+'</p></div>'}).join("")+'</div>'}
+function contact(){return '<h1>Contact us</h1><div class="two" style="margin-top:18px"><div class="box"><h3>Send a message</h3><form id="cf"><label>Name<input id="cn" required></label><label>Phone<input id="cp" type="tel" required></label><label>Message<textarea id="cm" rows="4" required></textarea></label><p class="err" id="ce"></p><button class="btn" type="submit">Send message</button></form><div id="cok" role="status"></div></div><div class="box"><h3>Get in touch</h3><p><a href="tel:+923001234567">0300-1234567</a><br><a href="mailto:info@jcbazar.com">info@jcbazar.com</a><br><a href="https://wa.me/923001234567">Chat on WhatsApp</a></p><h3 style="margin-top:16px">Hours</h3><p>Monday to Saturday, 10 am to 8 pm</p></div></div>'}
+function cart(){var k=Object.keys(C).filter(function(i){return find(i)});if(!k.length)return '<h1>Your cart</h1><p class="sub" style="margin:12px 0">Your cart is empty.</p><a class="btn" href="#shop">Start shopping</a>';
+var s=sub(),dl=s>=3000?0:250;return '<h1>Your cart</h1><table>'+k.map(function(i){var p=find(i);return '<tr><td><a class="back" href="#'+i+'">'+p.n+'</a><br><small>'+rs(p.p)+'</small></td><td class="q"><button data-qty="'+i+'" data-d="-1" aria-label="Less">-</button><span>'+C[i]+'</span><button data-qty="'+i+'" data-d="1" aria-label="More">+</button></td><td><b>'+rs(p.p*C[i])+'</b></td><td><button class="rm" data-rm="'+i+'">Remove</button></td></tr>'}).join("")+'</table><p>Subtotal: <b>'+rs(s)+'</b><br>Delivery: <b>'+(dl?rs(dl):"Free")+'</b><br>Total: <b style="color:var(--rose);font-size:20px">'+rs(s+dl)+'</b></p><div class="box" style="max-width:520px;margin-top:16px"><h3>Checkout</h3><form id="of"><label>Full name<input id="on" required></label><label>Phone<input id="op" type="tel" required></label><label>Address<textarea id="oa" rows="2" required></textarea></label><label>City<input id="oc" required></label><label>Payment<select id="oy"><option>Cash on delivery</option><option>Bank transfer</option></select></label><p class="err" id="oe"></p><button class="btn" type="submit">Place order</button></form></div>'}
+function route(){var h=(location.hash||"#home").slice(1),p=find(h),pg={home:home,shop:shop,about:about,services:services,feedback:feedback,contact:contact,cart:cart};
+$("app").innerHTML=p?detail(p):(pg[h]||home)();
+[].forEach.call(document.querySelectorAll("nav a[data-v]"),function(a){a.classList.toggle("on",a.getAttribute("data-v")==(p?"shop":h))});
+document.title=(p?p.n:"JC Bazar")+" | JC Bazar";window.scrollTo(0,0);$("cb").textContent="Cart ("+count()+")"}
+function toast(t){var e=$("toast");e.textContent=t;e.classList.add("on");setTimeout(function(){e.classList.remove("on")},1600)}
+document.addEventListener("click",function(e){var t=e.target.closest("[data-add],[data-cat],[data-qty],[data-rm]");if(!t)return;
+if(t.dataset.add){C[t.dataset.add]=(C[t.dataset.add]||0)+1;save();$("cb").textContent="Cart ("+count()+")";if(t.tagName=="BUTTON")toast("Added to cart")}
+if(t.dataset.cat){cat=t.dataset.cat;if(location.hash=="#shop")route();else location.hash="#shop"}
+if(t.dataset.qty){var q=(C[t.dataset.qty]||0)+Number(t.dataset.d);if(q<1)delete C[t.dataset.qty];else C[t.dataset.qty]=q;save();route()}
+if(t.dataset.rm){delete C[t.dataset.rm];save();route()}});
+function ph(s){return s.replace(/\D/g,"").length>=10}
+function esc(s){var d=document.createElement("div");d.textContent=s;return d.innerHTML}
+document.addEventListener("submit",function(e){e.preventDefault();var f=e.target,v=function(i){return $(i).value.trim()};
+if(f.id=="cf"){if(!ph(v("cp"))){$("ce").textContent="Enter a valid phone number with at least 10 digits.";return}f.style.display="none";$("cok").innerHTML="<h3>Thank you, "+esc(v("cn"))+"</h3><p>We have your message and will call you back soon. This is a demo, so nothing was sent.</p>"}
+if(f.id=="of"){if(!ph(v("op"))){$("oe").textContent="Enter a valid phone number with at least 10 digits.";return}
+var s=sub(),t=s+(s>=3000?0:250),no="JC-"+Math.floor(10000+Math.random()*90000);C={};save();$("cb").textContent="Cart (0)";
+$("app").innerHTML='<h1>Order placed</h1><div class="box" style="max-width:520px;margin-top:16px"><h3>Thank you, '+esc(v("on"))+'</h3><p>Order number: <b>'+no+'</b><br>Total: <b>'+rs(t)+'</b><br>Payment: '+esc(v("oy"))+'<br>Delivery to: '+esc(v("oa"))+', '+esc(v("oc"))+'</p><p>This is a demo store, so no real order was created.</p><a class="btn" href="#shop">Continue shopping</a></div>'}});
+addEventListener("hashchange",route);route();
+</script>
+</body>
+</html>
